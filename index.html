@@ -31,7 +31,7 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 3rem 1.5rem;
+      padding: 4.5rem 1.5rem 4rem;
       overflow-x: hidden;
     }
 
@@ -45,11 +45,10 @@
       position: relative;
     }
 
-    /* Texto superior centrado */
     .lens-beam-copy {
       width: 225px;
       z-index: 2;
-      margin-bottom: 38px;
+      margin-bottom: 24px;
     }
 
     .lens-beam-copy h1 {
@@ -79,14 +78,14 @@
       text-underline-offset: 2px;
     }
 
-    /* Contenedor de la cámara proporcional al texto */
     .camera-stage {
-      width: 240px;
-      max-width: 100%;
+      width: 100%;
+      max-width: 1040px;
       display: flex;
       justify-content: center;
-      align-items: center;
-      margin: 0 auto;
+      align-items: flex-start;
+      margin-top: -165px;
+      margin-bottom: -155px;
       pointer-events: none;
     }
 
@@ -99,7 +98,7 @@
     }
 
     .bottom-stamp {
-      margin-top: 44px;
+      margin-top: 68px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -141,36 +140,51 @@
       color: var(--ink-black);
     }
 
-    /* Ajuste responsivo */
-    @media (max-width: 600px) {
+    @media (max-width: 900px) {
       .lens-beam-copy {
         width: 195px;
-        margin-bottom: 28px;
-      }
-
-      .lens-beam-copy h1 {
-        font-size: 1.35rem;
-      }
-
-      .lens-beam-copy p {
-        font-size: 0.72rem;
       }
 
       .camera-stage {
-        width: 205px;
+        margin-top: -130px;
+        margin-bottom: -120px;
       }
 
       .bottom-stamp {
-        margin-top: 34px;
+        margin-top: 52px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .lens-beam-copy {
+        width: 165px;
+        margin-bottom: 18px;
+      }
+
+      .lens-beam-copy h1 {
+        font-size: 1.15rem;
+      }
+
+      .lens-beam-copy p {
+        font-size: 0.68rem;
+      }
+
+      .camera-stage {
+        margin-top: -90px;
+        margin-bottom: -85px;
+      }
+
+      .bottom-stamp {
+        margin-top: 40px;
       }
 
       .bottom-stamp .stamp-title {
-        font-size: 0.88rem;
+        font-size: 0.85rem;
       }
 
       .bottom-stamp .stamp-subtitle,
       .bottom-stamp .stamp-note {
-        font-size: 0.82rem;
+        font-size: 0.8rem;
       }
     }
   </style>
