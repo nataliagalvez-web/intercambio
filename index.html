@@ -155,36 +155,47 @@
       }
     }
 
+    /* Ajuste específico para celular */
     @media (max-width: 600px) {
+      body {
+        padding: 3rem 1.25rem;
+      }
+
       .lens-beam-copy {
-        width: 165px;
-        margin-bottom: 18px;
+        width: 210px;
+        margin-bottom: 16px;
       }
 
       .lens-beam-copy h1 {
-        font-size: 1.15rem;
+        font-size: 1.45rem;
       }
 
       .lens-beam-copy p {
-        font-size: 0.68rem;
+        font-size: 0.76rem;
       }
 
       .camera-stage {
-        margin-top: -90px;
-        margin-bottom: -85px;
+        width: 145%;
+        max-width: 540px;
+        margin-top: -65px;
+        margin-bottom: -65px;
       }
 
       .bottom-stamp {
-        margin-top: 40px;
+        margin-top: 32px;
       }
 
       .bottom-stamp .stamp-title {
-        font-size: 0.85rem;
+        font-size: 0.92rem;
       }
 
-      .bottom-stamp .stamp-subtitle,
+      .bottom-stamp .stamp-subtitle {
+        font-size: 0.86rem;
+      }
+
       .bottom-stamp .stamp-note {
-        font-size: 0.8rem;
+        margin-top: 1.8rem;
+        font-size: 0.85rem;
       }
     }
   </style>
