@@ -31,7 +31,7 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 4.5rem 1.5rem 4rem;
+      padding: 3rem 1.5rem;
       overflow-x: hidden;
     }
 
@@ -49,7 +49,7 @@
     .lens-beam-copy {
       width: 225px;
       z-index: 2;
-      margin-bottom: 24px;
+      margin-bottom: 38px;
     }
 
     .lens-beam-copy h1 {
@@ -79,14 +79,14 @@
       text-underline-offset: 2px;
     }
 
+    /* Contenedor de la cámara proporcional al texto */
     .camera-stage {
-      width: 100%;
-      max-width: 1040px;
+      width: 240px;
+      max-width: 100%;
       display: flex;
       justify-content: center;
-      align-items: flex-start;
-      margin-top: -165px;
-      margin-bottom: -155px;
+      align-items: center;
+      margin: 0 auto;
       pointer-events: none;
     }
 
@@ -99,7 +99,7 @@
     }
 
     .bottom-stamp {
-      margin-top: 68px;
+      margin-top: 44px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -142,51 +142,35 @@
     }
 
     /* Ajuste responsivo */
-    @media (max-width: 900px) {
-      .lens-beam-copy {
-        width: 195px;
-      }
-
-      .camera-stage {
-        margin-top: -130px;
-        margin-bottom: -120px;
-      }
-
-      .bottom-stamp {
-        margin-top: 52px;
-      }
-    }
-
     @media (max-width: 600px) {
       .lens-beam-copy {
-        width: 165px;
-        margin-bottom: 18px;
+        width: 195px;
+        margin-bottom: 28px;
       }
 
       .lens-beam-copy h1 {
-        font-size: 1.15rem;
+        font-size: 1.35rem;
       }
 
       .lens-beam-copy p {
-        font-size: 0.68rem;
+        font-size: 0.72rem;
       }
 
       .camera-stage {
-        margin-top: -90px;
-        margin-bottom: -85px;
+        width: 205px;
       }
 
       .bottom-stamp {
-        margin-top: 40px;
+        margin-top: 34px;
       }
 
       .bottom-stamp .stamp-title {
-        font-size: 0.85rem;
+        font-size: 0.88rem;
       }
 
       .bottom-stamp .stamp-subtitle,
       .bottom-stamp .stamp-note {
-        font-size: 0.8rem;
+        font-size: 0.82rem;
       }
     }
   </style>
@@ -202,7 +186,7 @@
     </article>
 
     <div class="camera-stage">
-      <img src="Intercambio/camara.png" alt="camara">
+      <img src="Intercambio/camara.png" class="img-camara" alt="camara">
     </div>
 
     <footer class="bottom-stamp">
